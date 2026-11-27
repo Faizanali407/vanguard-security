@@ -70,7 +70,7 @@ vanguard-security/
     |-- deliverable1-wireframes.pdf
     |-- sitemap.png
     `-- wireframe-*.png
-```
+```git commit --allow-empty -m "chore: trigger CI"
 
 ## Technologies
 
